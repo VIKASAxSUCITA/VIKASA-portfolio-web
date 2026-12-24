@@ -48,7 +48,7 @@ export default function HomeFooter({
         <div
           className="footer-main bg-contain"
           style={{
-            backgroundImage: "url(/assets/img/footer/footer-bg-large.jpg)",
+            backgroundImage: "none",
           }}
         >
           <div className="footer-top">

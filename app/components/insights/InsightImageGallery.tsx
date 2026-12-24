@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type InsightImageGalleryProps = {
   images: string[];
@@ -53,7 +54,7 @@ function ZoomIcon() {
 
 export default function InsightImageGallery({
   images,
-  altPrefix = "Insight image",
+  altPrefix: _altPrefix = "Insight image",
 }: InsightImageGalleryProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
@@ -144,8 +145,6 @@ export default function InsightImageGallery({
 
   if (count === 0) return null;
 
-  const current = images[index] ?? images[0];
-
   return (
     <>
       <div className="insight-gallery">
@@ -168,8 +167,7 @@ export default function InsightImageGallery({
           >
             {images.map((src, i) => (
               <div key={`${src}-${i}`} className="insight-gallery-slide">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={src} alt={`${altPrefix} ${i + 1}`} loading="lazy" />
+                <ImagePlaceholder />
               </div>
             ))}
           </div>
@@ -255,13 +253,7 @@ export default function InsightImageGallery({
               <Chevron dir="prev" />
             </button>
           ) : null}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={current}
-            alt={`${altPrefix} ${index + 1}`}
-            className="insight-lightbox-image"
-            onClick={(event) => event.stopPropagation()}
-          />
+          <ImagePlaceholder className="insight-lightbox-image" />
           {count > 1 ? (
             <button
               type="button"

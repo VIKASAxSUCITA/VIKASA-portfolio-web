@@ -4,6 +4,7 @@ import FooterSection from "@/app/components/home/FooterSection";
 import PageHeroCopy from "@/app/components/i18n/PageHeroCopy";
 import { loadPageContent } from "@/lib/content/firestore";
 import { ui } from "@/lib/i18n/ui";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -24,13 +25,10 @@ export default async function ServicesPage() {
         aria-label="Services"
       >
         <div className="vikasa-hero-bg">
-          <img
-            src="/assets/img/vikasa/banners/home-services-banner.jpg"
+          <ImagePlaceholder
+            className="vikasa-hero-bg-image"
             width={1920}
             height={1080}
-            loading="eager"
-            alt=""
-            className="vikasa-hero-bg-image"
           />
           <div className="vikasa-hero-overlay" aria-hidden />
         </div>

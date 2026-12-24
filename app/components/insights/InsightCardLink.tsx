@@ -29,17 +29,13 @@ function ArrowIcon() {
 export default function InsightCardLink({
   href,
   title,
-  image,
   index,
 }: InsightCardLinkProps) {
   const number = String(index + 1).padStart(2, "0");
 
   return (
     <a href={href} className="insight-tile" aria-label={title}>
-      <span
-        className="insight-tile-media"
-        style={{ backgroundImage: `url(${image})` }}
-      />
+      <span className="insight-tile-media" />
       <span className="insight-tile-overlay" aria-hidden />
       <span className="insight-tile-index" aria-hidden>
         {number}.

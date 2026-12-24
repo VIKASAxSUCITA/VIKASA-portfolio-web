@@ -64,7 +64,7 @@ export default function AdminLoginForm() {
     <div className="admin-login-card">
       <div className="admin-login-brand">
         <img
-          src="/assets/img/vikasa/vikasa_logo_blue.jpg"
+          src="/assets/img/vikasa/vikasa_logo.png"
           alt="VIKASA"
           width={108}
           height={40}

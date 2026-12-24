@@ -10,6 +10,7 @@ import {
 import type { EventsContent } from "@/lib/content/types";
 import { readLocalized } from "@/lib/i18n/localized";
 import { ui, uiT } from "@/lib/i18n/ui";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type EventsListProps = {
   heading: EventsContent["heading"];
@@ -97,13 +98,7 @@ export default function EventsList({ heading, posts }: EventsListProps) {
                   data-aos-delay={index * 60}
                 >
                   <div className="event-list-card-media">
-                    <img
-                      src={post.coverImage}
-                      alt=""
-                      width={420}
-                      height={280}
-                      loading="lazy"
-                    />
+                    <ImagePlaceholder width={420} height={280} />
                     <EventDateBadge startsAt={post.startsAt} />
                   </div>
 
