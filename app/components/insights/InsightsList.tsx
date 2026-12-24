@@ -8,6 +8,7 @@ import {
 } from "@/lib/content/insights";
 import type { InsightsContent } from "@/lib/content/types";
 import { readLocalized } from "@/lib/i18n/localized";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type InsightsListProps = {
   heading: InsightsContent["heading"];
@@ -84,7 +85,7 @@ export default function InsightsList({ heading, posts }: InsightsListProps) {
                   aria-label={title}
                 >
                   <span className="insight-scroll-card-media">
-                    <img src={post.image} alt="" loading="lazy" />
+                    <ImagePlaceholder />
                     {post.category ? (
                       <span className="insight-scroll-card-tag">
                         {post.category}

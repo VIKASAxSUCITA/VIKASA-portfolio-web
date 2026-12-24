@@ -4,6 +4,7 @@ import { useLocale } from "@/app/components/i18n/LocaleProvider";
 import type { InsightsContent } from "@/lib/content/types";
 import { readLocalized } from "@/lib/i18n/localized";
 import { ui, uiT } from "@/lib/i18n/ui";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type InsightsHeroProps = {
   heroTitle: InsightsContent["heroTitle"];
@@ -19,13 +20,10 @@ export default function InsightsHero({ heroTitle }: InsightsHeroProps) {
       aria-label="Insights"
     >
       <div className="vikasa-hero-bg">
-        <img
-          src="/assets/img/vikasa/banners/insights-banner.jpeg"
+        <ImagePlaceholder
+          className="vikasa-hero-bg-image"
           width={1920}
           height={1080}
-          loading="eager"
-          alt=""
-          className="vikasa-hero-bg-image"
         />
         <div className="vikasa-hero-overlay" aria-hidden />
       </div>

@@ -16,6 +16,7 @@ import {
   insightText,
 } from "@/lib/content/insights";
 import type { InsightPost } from "@/lib/content/types";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type HomeInsightsProps = {
   heading: LocalizedString | string;
@@ -97,7 +98,6 @@ function NavButton({
 function InsightScrollCard({
   href,
   title,
-  image,
   category,
   dateLabel,
   excerpt,
@@ -105,7 +105,6 @@ function InsightScrollCard({
 }: {
   href: string;
   title: string;
-  image: string;
   category: string;
   dateLabel: string;
   excerpt: string;
@@ -114,7 +113,7 @@ function InsightScrollCard({
   return (
     <a href={href} className="insight-scroll-card" aria-label={title}>
       <span className="insight-scroll-card-media">
-        <img src={image} alt="" loading="lazy" />
+        <ImagePlaceholder />
         {category ? (
           <span className="insight-scroll-card-tag">{category}</span>
         ) : null}
@@ -246,7 +245,6 @@ export default function HomeInsights({
         <InsightScrollCard
           href={postHref(post.id)}
           title={insightText(post, "title", locale)}
-          image={post.image}
           category={post.category}
           dateLabel={formatInsightDate(post.createdAt, locale)}
           excerpt={insightExcerpt(post, 110, locale)}

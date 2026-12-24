@@ -1,4 +1,5 @@
 import type { ElementType, ReactNode } from "react";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 import EditableText from "./EditableText";
 import EditableImage from "./EditableImage";
 
@@ -85,7 +86,7 @@ export function EditableMedia({
   className,
   width,
   height,
-  loading,
+  loading: _loading,
   edit,
 }: EditableMediaProps) {
   if (edit) {
@@ -100,14 +101,7 @@ export function EditableMedia({
   }
 
   return (
-    <img
-      src={src}
-      alt={alt}
-      className={className}
-      width={width}
-      height={height}
-      loading={loading}
-    />
+    <ImagePlaceholder className={className} width={width} height={height} />
   );
 }
 

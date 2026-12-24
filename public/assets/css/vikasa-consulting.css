@@ -2536,3 +2536,113 @@ a.vikasa-service-card-inner:focus .vikasa-service-card-cta {
     justify-content: center;
   }
 }
+
+/* Empty media slots — keep original image sizes and section colors */
+.image-placeholder {
+  display: block;
+  background: transparent;
+  max-width: 100%;
+}
+
+.vikasa-hero-bg .image-placeholder,
+.vikasa-hero-bg-image.image-placeholder {
+  width: 100% !important;
+  max-width: 100%;
+  height: 100% !important;
+  background: #5e3023;
+}
+
+.vikasa-hero-bg:has(.image-placeholder) .vikasa-hero-overlay,
+.vikasa-cta-banner-bg:has(.image-placeholder) .vikasa-cta-banner-overlay {
+  background: transparent;
+}
+
+.vikasa-cta-banner-image.image-placeholder {
+  width: 100% !important;
+  height: 100% !important;
+  background: #5e3023;
+}
+
+.vikasa-media-blob-photo .image-placeholder,
+.vikasa-media-blob .home-about-image.image-placeholder,
+.page-content .home-about-image.image-placeholder {
+  width: 100% !important;
+  height: 100% !important;
+  background: #efe7dd;
+}
+
+.insight-scroll-card-media .image-placeholder,
+.page-content .home-event-card-media .image-placeholder,
+.event-list-card-media .image-placeholder {
+  width: 100% !important;
+  height: 100% !important;
+  background: #ebe4dc;
+}
+
+.insight-article-cover .image-placeholder,
+.insight-article-cover .insight-article-cover-media.image-placeholder {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  background: #f4eee7;
+}
+
+.event-detail-feature .image-placeholder {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10;
+  background: #f3eee9;
+}
+
+.page-banner .media .image-placeholder,
+.page-banner .media-bg .image-placeholder {
+  width: 100% !important;
+  height: 100% !important;
+  background: #5e3023;
+}
+
+.insight-gallery-slide .image-placeholder {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10;
+  background: #f4eee7;
+}
+
+.service-detail-gallery .insight-gallery-slide .image-placeholder {
+  max-height: none;
+  min-height: 360px;
+  aspect-ratio: 4 / 3;
+}
+
+.insight-lightbox-image.image-placeholder {
+  width: min(1100px, 94vw) !important;
+  height: min(88vh, 620px) !important;
+  max-width: min(1100px, 94vw);
+  max-height: 88vh;
+  background: #f4eee7;
+}
+
+.logo-marquee-img.image-placeholder,
+.page-content .logo-marquee-img.image-placeholder {
+  width: 140px !important;
+  height: 42px !important;
+  max-width: 220px;
+  max-height: 110px;
+  background: transparent;
+}
+
+.page-content .logo-marquee-img.image-placeholder {
+  width: 180px !important;
+  height: 80px !important;
+}
+
+.insight-card-media .image-placeholder {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10;
+  background: #f4eee7;
+}
+
+.insight-tile-media {
+  background: #5e3023;
+}

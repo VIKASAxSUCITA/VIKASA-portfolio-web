@@ -4,6 +4,7 @@ import LocalizedEditableField from "@/app/components/i18n/LocalizedEditableField
 import LocalizedSection from "@/app/components/i18n/LocalizedSection";
 import type { HomeContent } from "@/lib/content/types";
 import { asLocalized, readLocalized, setLocalized } from "@/lib/i18n/localized";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 import { ArrowIcon, SectionButton } from "../admin/EditableField";
 
 type Cta = HomeContent["cta"];
@@ -60,13 +61,10 @@ export default function HomeCta({ content, edit }: HomeCtaProps) {
       {(locale) => (
         <section className="consulting-cta vikasa-cta-banner">
           <div className="vikasa-cta-banner-bg" aria-hidden>
-            <img
-              src="/assets/img/vikasa/aboutUS_Banner_Page.png"
-              alt=""
+            <ImagePlaceholder
+              className="vikasa-cta-banner-image"
               width={1920}
               height={800}
-              loading="lazy"
-              className="vikasa-cta-banner-image"
             />
             <div className="vikasa-cta-banner-overlay" />
           </div>

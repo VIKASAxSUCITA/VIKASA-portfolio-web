@@ -4,6 +4,7 @@ import type { LogoItem } from "@/lib/content/logos";
 import { useLocale } from "@/app/components/i18n/LocaleProvider";
 import type { LocalizedString } from "@/lib/i18n/locale";
 import { t } from "@/lib/i18n/locale";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type LogoMarqueeProps = {
   title: LocalizedString | string;
@@ -16,14 +17,7 @@ type LogoMarqueeProps = {
 
 function LogoMark({ item }: { item: LogoItem }) {
   if (item.logo) {
-    return (
-      <img
-        src={item.logo}
-        alt={item.name}
-        className="logo-marquee-img"
-        loading="lazy"
-      />
-    );
+    return <ImagePlaceholder className="logo-marquee-img" />;
   }
   return <span className="logo-marquee-text">{item.name}</span>;
 }

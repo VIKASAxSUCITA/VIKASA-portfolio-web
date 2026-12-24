@@ -20,6 +20,7 @@ import {
 import type { EventPost } from "@/lib/content/types";
 import type { Locale } from "@/lib/i18n/locale";
 import { ui, uiT } from "@/lib/i18n/ui";
+import { stripImagesFromBodyHtml } from "@/lib/content/insightHtml";
 
 type EventContactInfo = {
   email?: string;
@@ -83,7 +84,9 @@ export default function EventDetailsBody({
 
   const displayTitle = eventText(post, "title", locale);
   const displaySummary = eventText(post, "summary", locale);
-  const displayBody = eventText(post, "body", locale);
+  const displayBody = edit
+    ? eventText(post, "body", locale)
+    : stripImagesFromBodyHtml(eventText(post, "body", locale));
 
   const dateLabel = formatEventBadgeDate(post.startsAt, locale);
   const timeRange = formatEventTimeRange(post.startsAt, post.endsAt, locale);

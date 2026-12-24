@@ -19,6 +19,7 @@ import {
 } from "@/lib/content/insights";
 import type { InsightPost } from "@/lib/content/types";
 import type { Locale } from "@/lib/i18n/locale";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type InsightDetailsBodyProps = {
   post: InsightPost;
@@ -179,8 +180,7 @@ export default function InsightDetailsBody({
                         href={`/insights/${item.id}`}
                         className="insight-card-media"
                       >
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={item.image} alt={itemTitle} loading="lazy" />
+                        <ImagePlaceholder />
                       </a>
                       <div className="insight-card-body">
                         <div className="insight-card-meta">

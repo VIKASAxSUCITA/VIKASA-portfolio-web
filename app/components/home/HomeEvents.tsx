@@ -12,6 +12,7 @@ import type { EventPost } from "@/lib/content/types";
 import type { LocalizedString } from "@/lib/i18n/locale";
 import { readLocalized } from "@/lib/i18n/localized";
 import { ui, uiT } from "@/lib/i18n/ui";
+import ImagePlaceholder from "@/app/components/shared/ImagePlaceholder";
 
 type HomeEventsProps = {
   heading: LocalizedString | string;
@@ -140,13 +141,7 @@ export default function HomeEvents({
                   aria-label={title}
                 >
                   <span className="home-event-card-media">
-                    <img
-                      src={post.coverImage}
-                      alt=""
-                      width={420}
-                      height={240}
-                      loading="lazy"
-                    />
+                    <ImagePlaceholder width={420} height={240} />
                     <EventDateBadge startsAt={post.startsAt} />
                   </span>
 
